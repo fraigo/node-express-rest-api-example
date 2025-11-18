@@ -19,5 +19,5 @@ app.get('/debug-secret', (req, res) => {
 });
 
 app.listen(port, () => {
-  console.log(`Server listening on port ${port1}`);
+  console.log(`Server listening on port ${port10}`);
 });
