@@ -5,7 +5,7 @@ const app = express();
 const port = process.env.PORT || 3000;
 
 //token
-const API_SECRET = "token12345_SUPER_SECRET_TOKEN";
+const API_SECRET = "1token12345_SUPER_SECRET_TOKEN";
 
 app.get('/', (req, res) => {
   res.send('Server is running');
